@@ -1,0 +1,14 @@
+public class Main {
+  public static void main(String[] args) {
+    System.out.println("1)name: monisha.p");
+       System.out.println("2)class: 2nd b.com(pa)");
+       System.out.println("3)department:commerce");
+        System.out.println("4)roll.no:24upa04022");
+           System.out.println("5) admission.no : 3284");
+                       System.out.println("6)collage: vicas");
+                       System.out.println("7)district:elayampalayam");
+                      System.out.println("8) blood group:b+");
+                       System.out.println("9)mother name: revathi.p");
+                       System.out.println("10) father name: periyasamy.v");
+  }
+}
